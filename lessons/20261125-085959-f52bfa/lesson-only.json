@@ -1,0 +1,129 @@
+{
+  "title": "Pecahan Senilai",
+  "subtitle": "Materi Matematika",
+  "scenes": [
+    {
+      "heading": "Apa itu Pecahan Senilai?",
+      "lead": "Mari kita pelajari tentang pecahan senilai.",
+      "narration": "Pecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda. Contohnya, satu per dua sama nilainya dengan dua per empat, karena keduanya menyatakan setengah bagian.",
+      "bullets": [
+        "<b>Pecahan senilai</b> memiliki nilai yang sama",
+        "<b>Contoh:</b> 1/2 = 2/4",
+        "<b>Pembilang dan penyebut</b> berbeda"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Pecahan senilai",
+        "meaning": "dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda"
+      }
+    },
+    {
+      "heading": "Cara Menemukan Pecahan Senilai",
+      "lead": "Sekarang, kita akan lihat cara menemukan pecahan senilai.",
+      "narration": "Untuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama. Misalnya, satu per tiga dikali dua per dua menjadi dua per enam.",
+      "bullets": [
+        "<b>Kali atau bagi</b> dengan bilangan sama",
+        "<b>Contoh:</b> 1/3 x 2/2",
+        "<b>Pembilang dan penyebut</b> harus sama"
+      ],
+      "diagram": [],
+      "formula": "1/3 x 2/2 = 2/6",
+      "term": {
+        "name": "Pembilang dan penyebut",
+        "meaning": "harus dikali atau dibagi dengan bilangan yang sama, jika tidak nilainya berubah"
+      }
+    },
+    {
+      "heading": "Contoh Penjumlahan Pecahan",
+      "lead": "Mari kita lihat contoh penjumlahan pecahan senilai.",
+      "narration": "Pecahan senilai dipakai untuk menyamakan penyebut saat menjumlahkan atau mengurangkan pecahan. Contoh: satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat.",
+      "bullets": [
+        "<b>Contoh:</b> 1/2 + 1/4",
+        "<b>Hasil:</b> 3/4",
+        "<b>Menyamakan penyebut</b> penting"
+      ],
+      "diagram": [],
+      "formula": "1/2 + 1/4 = 3/4",
+      "term": {
+        "name": "Menyamakan penyebut",
+        "meaning": "dipakai saat menjumlahkan atau mengurangkan pecahan"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa itu pecahan senilai?",
+      "pilihan": [
+        "Pecahan dengan nilai sama",
+        "Pecahan dengan penyebut sama",
+        "Pecahan dengan pembilang sama",
+        "Pecahan yang tidak sama"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Pecahan senilai adalah pecahan yang memiliki nilai yang sama."
+    },
+    {
+      "pertanyaan": "Bagaimana cara menemukan pecahan senilai?",
+      "pilihan": [
+        "Mengalikan pembilang dan penyebut",
+        "Menjumlahkan pecahan",
+        "Mengurangkan pecahan",
+        "Membagi pecahan"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Untuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama."
+    },
+    {
+      "pertanyaan": "Contoh pecahan senilai mana yang benar?",
+      "pilihan": [
+        "1/2 = 2/4",
+        "1/3 = 2/5",
+        "1/4 = 3/8",
+        "1/5 = 2/7"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "1/2 sama dengan 2/4, keduanya adalah pecahan senilai."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi jika pembilang dan penyebut tidak dikali dengan bilangan sama?",
+      "pilihan": [
+        "Nilainya tetap",
+        "Nilainya berubah",
+        "Menjadi pecahan senilai",
+        "Tidak ada perubahan"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Jika tidak dikali atau dibagi dengan bilangan yang sama, nilainya berubah."
+    },
+    {
+      "pertanyaan": "Apa hasil dari 1/2 + 1/4?",
+      "pilihan": [
+        "1/4",
+        "3/4",
+        "1/2",
+        "2/4"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Hasil dari 1/2 + 1/4 adalah 3/4."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 994,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 1408,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 2,
+  "_validation_problems": []
+}

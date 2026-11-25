@@ -1,0 +1,133 @@
+{
+  "title": "Sistem Pencernaan Manusia",
+  "subtitle": "Pelajaran IPA",
+  "scenes": [
+    {
+      "heading": "Pengertian Sistem Pencernaan",
+      "lead": "Mari kita pelajari sistem pencernaan manusia.",
+      "narration": "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh. Organ-organ pencernaan ini meliputi mulut, kerongkongan, lambung, usus halus, usus besar, dan anus.",
+      "bullets": [
+        "<b>Sistem pencernaan</b> mengubah makanan menjadi zat gizi",
+        "<b>Organ pencernaan</b>: mulut, lambung, usus halus",
+        "<b>Pencernaan</b> dimulai di mulut"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Sistem pencernaan manusia",
+        "meaning": "rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh."
+      }
+    },
+    {
+      "heading": "Proses Pencernaan Makanan",
+      "lead": "Bagaimana makanan dicerna dalam tubuh?",
+      "narration": "Pencernaan dimulai di mulut, di mana gigi mengunyah makanan menjadi potongan kecil. Air liur mengandung enzim amilase yang mulai memecah zat tepung menjadi gula, sebelum makanan masuk ke lambung.",
+      "bullets": [
+        "Pencernaan dimulai di <b>mulut</b>",
+        "Gigi mengunyah makanan menjadi <b>potongan kecil</b>",
+        "Air liur mengandung <b>amilase</b>"
+      ],
+      "diagram": [
+        "Mulut",
+        "Lambung",
+        "Usus Halus"
+      ],
+      "formula": "",
+      "term": {
+        "name": "Amilase",
+        "meaning": "enzim dalam air liur yang mulai memecah zat tepung menjadi gula."
+      }
+    },
+    {
+      "heading": "Penyerapan Zat Gizi",
+      "lead": "Di mana zat gizi diserap?",
+      "narration": "Setelah makanan dicerna di lambung, makanan masuk ke usus halus. Di sinilah sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati.",
+      "bullets": [
+        "Makanan masuk ke <b>usus halus</b>",
+        "Sebagian besar <b>penyerapan zat gizi</b> terjadi di sini",
+        "Bantuan <b>enzim</b> dari pankreas dan empedu"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Usus halus",
+        "meaning": "tempat sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa yang dimaksud dengan sistem pencernaan manusia?",
+      "pilihan": [
+        "Rangkaian organ untuk mengubah makanan",
+        "Proses mengunyah makanan",
+        "Zat yang dicerna di lambung",
+        "Organ yang menyerap air"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi."
+    },
+    {
+      "pertanyaan": "Di mana pencernaan makanan dimulai?",
+      "pilihan": [
+        "Di lambung",
+        "Di usus halus",
+        "Di mulut",
+        "Di kerongkongan"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Pencernaan dimulai di mulut, di mana makanan dikunyah."
+    },
+    {
+      "pertanyaan": "Enzim apa yang terdapat dalam air liur?",
+      "pilihan": [
+        "Pepsin",
+        "Amilase",
+        "Asam lambung",
+        "Empedu"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Air liur mengandung enzim amilase yang memecah zat tepung."
+    },
+    {
+      "pertanyaan": "Apa fungsi asam lambung?",
+      "pilihan": [
+        "Mencerna makanan",
+        "Menyerap zat gizi",
+        "Mengunyah makanan",
+        "Menghasilkan empedu"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Asam lambung berfungsi untuk mencerna makanan di lambung."
+    },
+    {
+      "pertanyaan": "Di mana sebagian besar penyerapan zat gizi terjadi?",
+      "pilihan": [
+        "Di lambung",
+        "Di usus besar",
+        "Di usus halus",
+        "Di mulut"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Sebagian besar penyerapan zat gizi terjadi di usus halus."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1465,
+    "completion_tokens": 984,
+    "total_tokens": 2449,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": []
+}

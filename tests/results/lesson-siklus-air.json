@@ -1,0 +1,133 @@
+{
+  "title": "Siklus Air",
+  "subtitle": "Pelajaran IPA",
+  "scenes": [
+    {
+      "heading": "Pengertian Siklus Air",
+      "lead": "Mari kita pelajari siklus air.",
+      "narration": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus. Proses ini sangat penting untuk menjaga ketersediaan air bersih di bumi.",
+      "bullets": [
+        "<b>Siklus air</b> adalah perputaran air",
+        "<b>Terjadi terus-menerus</b> di bumi"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Siklus air",
+        "meaning": "perputaran air di bumi yang terjadi terus-menerus"
+      }
+    },
+    {
+      "heading": "Proses Siklus Air",
+      "lead": "Siklus air melibatkan beberapa proses.",
+      "narration": "Air dari laut, sungai, dan danau menguap karena panas matahari, proses ini disebut evaporasi. Uap air naik ke udara, mendingin, dan membentuk awan melalui kondensasi.",
+      "bullets": [
+        "<b>Evaporasi</b>: air menguap",
+        "<b>Kondensasi</b>: uap membentuk awan"
+      ],
+      "diagram": [
+        "Air",
+        "Evaporasi",
+        "Uap Air",
+        "Kondensasi"
+      ],
+      "formula": "",
+      "term": {
+        "name": "Evaporasi",
+        "meaning": "proses air menguap karena panas matahari"
+      }
+    },
+    {
+      "heading": "Hujan dan Transpirasi",
+      "lead": "Hujan dan transpirasi adalah bagian penting.",
+      "narration": "Ketika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan, yang disebut presipitasi. Tumbuhan juga berperan dalam siklus ini melalui proses transpirasi.",
+      "bullets": [
+        "<b>Presipitasi</b>: air jatuh sebagai hujan",
+        "<b>Transpirasi</b>: air dilepas melalui daun"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Presipitasi",
+        "meaning": "proses jatuhnya air hujan"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa itu siklus air?",
+      "pilihan": [
+        "Perputaran air di bumi",
+        "Proses fotosintesis",
+        "Penguapan air",
+        "Pembentukan awan"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi saat air menguap?",
+      "pilihan": [
+        "Menjadi air tanah",
+        "Menjadi uap air",
+        "Menjadi hujan",
+        "Menjadi awan"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Air menguap karena panas matahari dan menjadi uap air."
+    },
+    {
+      "pertanyaan": "Apa yang dimaksud dengan presipitasi?",
+      "pilihan": [
+        "Air menguap",
+        "Air jatuh sebagai hujan",
+        "Uap membentuk awan",
+        "Air meresap ke tanah"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Presipitasi adalah proses jatuhnya air hujan."
+    },
+    {
+      "pertanyaan": "Apa peran tumbuhan dalam siklus air?",
+      "pilihan": [
+        "Menyerap air tanah",
+        "Menghasilkan uap air",
+        "Membentuk awan",
+        "Mengalirkan air ke laut"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Tumbuhan melepaskan air yang diserap akar ke udara melalui daun."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi setelah awan jenuh?",
+      "pilihan": [
+        "Air menguap",
+        "Air jatuh sebagai hujan",
+        "Uap membentuk awan",
+        "Air meresap ke tanah"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Setelah awan jenuh, air jatuh kembali ke bumi sebagai hujan."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1390,
+    "completion_tokens": 846,
+    "total_tokens": 2236,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": [
+    "soal 4 jawaban benar tidak berdasar materi: 'Menghasilkan uap air'"
+  ]
+}

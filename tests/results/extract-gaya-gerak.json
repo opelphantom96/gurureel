@@ -1,0 +1,57 @@
+{
+  "judul": "Gaya dan Gerak",
+  "mata_pelajaran": "Fisika",
+  "ringkasan": "Halaman menjelaskan bahwa gaya adalah dorongan atau tarikan yang dapat mengubah gerak benda, menyebut satuan gaya newton (N), menjelaskan Hukum pertama Newton (kelembaman/inersia), dan menjelaskan gesekan.",
+  "poin_penting": [
+    "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak suatu benda.",
+    "Gaya dapat membuat benda yang diam menjadi bergerak, benda yang bergerak menjadi berhenti, atau mengubah arah gerak benda.",
+    "Satuan gaya adalah newton, disingkat N.",
+    "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya: benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak, kecuali ada gaya yang bekerja padanya.",
+    "Sifat ini disebut kelembaman atau inersia.",
+    "Gesekan adalah gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan.",
+    "Gesekan membuat benda melambat, misalnya rem sepeda yang menekan roda."
+  ],
+  "istilah": [
+    {
+      "istilah": "Gaya",
+      "arti": "dorongan atau tarikan yang dapat mengubah gerak suatu benda"
+    },
+    {
+      "istilah": "Newton (N)",
+      "arti": "satuan gaya, disingkat N"
+    },
+    {
+      "istilah": "Hukum pertama Newton",
+      "arti": "benda cenderung mempertahankan keadaannya: benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak, kecuali ada gaya yang bekerja padanya"
+    },
+    {
+      "istilah": "Kelembaman / Inersia",
+      "arti": "sifat benda yang mempertahankan keadaannya"
+    },
+    {
+      "istilah": "Gesekan",
+      "arti": "gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan"
+    }
+  ],
+  "rumus_atau_contoh": [
+    "Satuan gaya adalah newton, disingkat N."
+  ],
+  "teks_terbaca": "BUKU PAKET · FISIKA\n\nGaya dan Gerak\n\nGaya adalah dorongan atau tarikan yang dapat mengubah gerak suatu benda. Gaya dapat membuat benda yang diam menjadi bergerak, benda yang bergerak menjadi berhenti, atau mengubah arah gerak benda. Satuan gaya adalah newton, disingkat N.\n\nHukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya: benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak, kecuali ada gaya yang bekerja padanya. Sifat ini disebut kelembaman atau inersia.\n\nGesekan adalah gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan. Gesekan membuat benda melambat, misalnya rem sepeda yang menekan roda. Tanpa gesekan, kita tidak dapat berjalan karena kaki akan tergelincir.\n\nHal penting\n\n• Gaya adalah dorongan atau tarikan yang dapat mengubah gerak benda\n• Gaya dapat membuat benda diam menjadi bergerak dan sebaliknya\n• Satuan gaya adalah newton (N)\n• Hukum pertama Newton: benda mempertahankan keadaannya (kelembaman/inersia)",
+  "model": "gpt-5-mini-2025-08-07",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 2776,
+    "total_tokens": 4679,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2112,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

@@ -1,0 +1,191 @@
+{
+  "material": {
+    "judul": "Fotosintesis",
+    "mata_pelajaran": "IPA",
+    "ringkasan": "Fotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen.",
+    "poin_penting": [
+      "Fotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen.",
+      "Proses ini berlangsung di dalam daun, tepatnya di bagian yang disebut kloroplas.",
+      "Di dalam kloroplas terdapat pigmen hijau bernama klorofil yang menangkap energi cahaya matahari dan memberi warna hijau pada daun.",
+      "Tanpa klorofil, tumbuhan tidak dapat berfotosintesis.",
+      "Hasil fotosintesis berupa glukosa, yaitu gula sederhana yang dipakai tumbuhan sebagai sumber energi dan bahan untuk tumbuh.",
+      "Oksigen yang dihasilkan dilepas ke udara melalui stomata, yaitu pori-pori kecil di permukaan daun."
+    ],
+    "istilah": [
+      {
+        "istilah": "Fotosintesis",
+        "arti": "proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen"
+      },
+      {
+        "istilah": "Kloroplas",
+        "arti": "bagian di daun tempat berlangsungnya proses fotosintesis"
+      },
+      {
+        "istilah": "Klorofil",
+        "arti": "pigmen hijau yang menangkap energi cahaya matahari dan memberi warna hijau pada daun"
+      },
+      {
+        "istilah": "Glukosa",
+        "arti": "gula sederhana yang dipakai tumbuhan sebagai sumber energi dan bahan untuk tumbuh"
+      },
+      {
+        "istilah": "Stomata",
+        "arti": "pori-pori kecil di permukaan daun"
+      }
+    ],
+    "rumus_atau_contoh": [
+      "6CO2 + 6H2O + cahaya → C6H12O6 + 6O2"
+    ],
+    "teks_terbaca": "BUKU PAKET · IPA\n\nFotosintesis\n\nFotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen. Proses ini berlangsung di dalam daun, tepatnya di bagian yang disebut kloroplas.\n\nDi dalam kloroplas terdapat pigmen hijau bernama klorofil. Klorofil inilah yang menangkap energi cahaya matahari dan memberi warna hijau pada daun. Tanpa klorofil, tumbuhan tidak dapat berfotosintesis.\n\nHasil fotosintesis berupa glukosa, yaitu gula sederhana yang dipakai tumbuhan sebagai sumber energi dan bahan untuk tumbuh. Oksigen yang dihasilkan dilepas ke udara melalui stomata, yaitu pori-pori kecil di permukaan daun.\n\nHal penting\n\n• Fotosintesis mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen\n\n• Fotosintesis berlangsung di daun, di dalam kloroplas\n\n• Klorofil adalah pigmen hijau yang menangkap energi cahaya matahari\n\n• Klorofil memberi warna hijau pada daun\n\n6CO2 + 6H2O + cahaya → C6H12O6 + 6O2\n\nBab 3 · halaman 42",
+    "model": "gpt-5-mini-2025-08-07",
+    "usage": {
+      "prompt_tokens": 1903,
+      "completion_tokens": 2110,
+      "total_tokens": 4013,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1408,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "attempts": 1
+  },
+  "lesson": {
+    "title": "Pelajaran Fotosintesis",
+    "subtitle": "Proses Penting Tumbuhan Hijau",
+    "scenes": [
+      {
+        "heading": "Apa itu Fotosintesis?",
+        "lead": "Mari kita pelajari tentang fotosintesis.",
+        "narration": "Fotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen. Proses ini sangat penting bagi kehidupan di Bumi.",
+        "bullets": [
+          "<b>Proses tumbuhan hijau</b>",
+          "<b>Mengubah cahaya, air, CO2</b>",
+          "<b>Menjadi makanan dan oksigen</b>"
+        ],
+        "diagram": [],
+        "formula": "",
+        "term": {
+          "name": "Fotosintesis",
+          "meaning": "proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen"
+        }
+      },
+      {
+        "heading": "Bagian Penting Fotosintesis",
+        "lead": "Sekarang, kita lihat bagian-bagian pentingnya.",
+        "narration": "Proses fotosintesis berlangsung di dalam daun, tepatnya di bagian yang disebut kloroplas. Di dalam kloroplas terdapat pigmen hijau bernama klorofil yang menangkap energi cahaya matahari.",
+        "bullets": [
+          "<b>Berlangsung di daun</b>",
+          "<b>Kloroplas tempat fotosintesis</b>",
+          "<b>Klorofil menangkap cahaya</b>"
+        ],
+        "diagram": [
+          "Cahaya",
+          "Klorofil",
+          "Kloroplas"
+        ],
+        "formula": "",
+        "term": {
+          "name": "Klorofil",
+          "meaning": "pigmen hijau yang menangkap energi cahaya matahari"
+        }
+      },
+      {
+        "heading": "Hasil Fotosintesis",
+        "lead": "Apa yang dihasilkan dari fotosintesis?",
+        "narration": "Hasil fotosintesis berupa glukosa, yaitu gula sederhana yang dipakai tumbuhan sebagai sumber energi. Selain itu, oksigen yang dihasilkan dilepas ke udara melalui stomata.",
+        "bullets": [
+          "<b>Hasil: Glukosa</b>",
+          "<b>Digunakan sebagai energi</b>",
+          "<b>Oksigen dilepas melalui stomata</b>"
+        ],
+        "diagram": [],
+        "formula": "6CO2 + 6H2O + cahaya → C6H12O6 + 6O2",
+        "term": {
+          "name": "Glukosa",
+          "meaning": "gula sederhana yang dipakai tumbuhan sebagai sumber energi"
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "pertanyaan": "Apa yang dihasilkan dari fotosintesis?",
+        "pilihan": [
+          "Glukosa dan oksigen",
+          "Karbon dioksida dan air",
+          "Hidrogen dan nitrogen",
+          "Gula dan garam"
+        ],
+        "jawaban_benar": 0,
+        "penjelasan": "Hasil fotosintesis adalah glukosa dan oksigen."
+      },
+      {
+        "pertanyaan": "Di mana fotosintesis berlangsung?",
+        "pilihan": [
+          "Di akar",
+          "Di batang",
+          "Di daun",
+          "Di bunga"
+        ],
+        "jawaban_benar": 2,
+        "penjelasan": "Fotosintesis berlangsung di dalam daun, tepatnya di kloroplas."
+      },
+      {
+        "pertanyaan": "Apa fungsi klorofil?",
+        "pilihan": [
+          "Memberi warna merah pada daun",
+          "Menangkap energi cahaya",
+          "Menghasilkan karbon dioksida",
+          "Menyimpan air"
+        ],
+        "jawaban_benar": 1,
+        "penjelasan": "Klorofil menangkap energi cahaya matahari untuk fotosintesis."
+      },
+      {
+        "pertanyaan": "Apa yang terjadi tanpa klorofil?",
+        "pilihan": [
+          "Tumbuhan tidak bisa berfotosintesis",
+          "Tumbuhan tumbuh lebih cepat",
+          "Tumbuhan menghasilkan lebih banyak oksigen",
+          "Tumbuhan menjadi lebih hijau"
+        ],
+        "jawaban_benar": 0,
+        "penjelasan": "Tanpa klorofil, tumbuhan tidak dapat berfotosintesis."
+      },
+      {
+        "pertanyaan": "Apa yang dilepas ke udara selama fotosintesis?",
+        "pilihan": [
+          "Karbon dioksida",
+          "Oksigen",
+          "Air",
+          "Glukosa"
+        ],
+        "jawaban_benar": 1,
+        "penjelasan": "Oksigen yang dihasilkan fotosintesis dilepas ke udara melalui stomata."
+      }
+    ],
+    "_model": "gpt-4o-mini-2024-07-18",
+    "_usage": {
+      "prompt_tokens": 1453,
+      "completion_tokens": 903,
+      "total_tokens": 2356,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "_attempts": 1,
+    "_validation_problems": []
+  }
+}

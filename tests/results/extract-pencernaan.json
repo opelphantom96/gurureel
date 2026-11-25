@@ -1,0 +1,54 @@
+{
+  "judul": "Sistem Pencernaan Manusia",
+  "mata_pelajaran": "IPA",
+  "ringkasan": "Halaman menjelaskan bahwa sistem pencernaan adalah rangkaian organ yang mengubah makanan menjadi zat gizi yang dapat diserap tubuh, menyebutkan organ-organ pencernaan, dan menjelaskan proses pencernaan dari mulut hingga usus halus.",
+  "poin_penting": [
+    "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh.",
+    "Organ-organ itu antara lain mulut, kerongkongan, lambung, usus halus, usus besar, dan anus.",
+    "Pencernaan dimulai di mulut.",
+    "Gigi mengunyah makanan menjadi potongan kecil, sedangkan air liur mengandung enzim amilase yang mulai memecah zat tepung menjadi gula.",
+    "Di lambung, makanan dicerna oleh asam lambung dan enzim pepsin yang memecah protein.",
+    "Setelah itu makanan masuk ke usus halus, tempat sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati."
+  ],
+  "istilah": [
+    {
+      "istilah": "Sistem pencernaan manusia",
+      "arti": "rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh."
+    },
+    {
+      "istilah": "Amilase",
+      "arti": "enzim dalam air liur yang mulai memecah zat tepung menjadi gula."
+    },
+    {
+      "istilah": "Pepsin",
+      "arti": "enzim yang memecah protein."
+    },
+    {
+      "istilah": "Asam lambung",
+      "arti": "zat di lambung yang mencerna makanan."
+    },
+    {
+      "istilah": "Usus halus",
+      "arti": "tempat sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati."
+    }
+  ],
+  "rumus_atau_contoh": [],
+  "teks_terbaca": "BUKU PAKET · IPA\n\nSistem Pencernaan Manusia\n\nSistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh. Organ-organ itu antara lain mulut, kerongkongan, lambung, usus halus, usus besar, dan anus.\n\nPencernaan dimulai di mulut. Gigi mengunyah makanan menjadi potongan kecil, sedangkan air liur mengandung enzim amilase yang mulai memecah zat tepung menjadi gula. Dari mulut, makanan didorong ke lambung melalui kerongkongan.\n\nDi lambung, makanan dicerna oleh asam lambung dan enzim pepsin yang memecah protein. Setelah itu makanan masuk ke usus halus, tempat sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati.\n\nHal penting\n\n- Sistem pencernaan mengubah makanan menjadi zat gizi yang dapat diserap tubuh\n- Organ pencernaan: mulut, kerongkongan, lambung, usus halus, usus besar, anus\n- Pencernaan dimulai di mulut\n- Air liur mengandung enzim amilase yang memecah zat tepung menjadi gula",
+  "model": "gpt-5-mini-2025-08-07",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 3056,
+    "total_tokens": 4959,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2368,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GuruReel — Foto Buku Jadi Video Pelajaran</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <div class="logo">🎬 GuruReel</div>
+  <div class="tagline">Foto halaman buku → video pelajaran animasi + kuis</div>
+</header>
+
+<main>
+  <section class="card" id="step1">
+    <h2>1 · Foto halaman buku</h2>
+    <p class="hint">Foto satu halaman buku paket (teks jelas, cahaya cukup), atau pilih salah satu contoh di bawah.</p>
+    <label class="upload">
+      <input type="file" id="photo" accept="image/*" hidden>
+      <span class="upload-btn">📷 Pilih / foto halaman buku</span>
+    </label>
+    <div id="preview" hidden>
+      <img id="preview-img" alt="Foto halaman buku">
+      <div class="row"><button id="extract-btn" class="primary">Ekstrak materi dengan AI</button></div>
+    </div>
+    <div id="samples"><p class="hint">Memuat contoh halaman…</p></div>
+  </section>
+
+  <section class="card" id="step2" hidden>
+    <h2>2 · Materi yang terbaca</h2>
+    <div id="material"></div>
+    <p class="meta" id="extract-meta"></p>
+    <div class="row"><button id="lesson-btn" class="primary">Susun pelajaran &amp; kuis</button></div>
+  </section>
+
+  <section class="card" id="step3" hidden>
+    <h2>3 · Naskah video + kuis</h2>
+    <div id="lesson-view"></div>
+    <p class="warn" id="lesson-warn" hidden></p>
+    <div class="row"><button id="render-btn" class="primary">🎥 Render video pelajaran</button></div>
+    <p class="hint">Render memakan waktu ±1–2 menit (animasi + narasi suara). Kamu bisa menunggu di halaman ini.</p>
+  </section>
+
+  <section class="card" id="step4" hidden>
+    <h2>4 · Video pelajaranmu</h2>
+    <div id="render-status"><p class="hint">Menunggu render…</p></div>
+    <video id="player" controls playsinline hidden></video>
+    <div class="row" id="download-row" hidden>
+      <a id="download-link" class="primary btn-link" download>⬇ Unduh video (MP4)</a>
+    </div>
+    <div id="quiz-box" hidden>
+      <h3>📝 Kuis — uji pemahamanmu</h3>
+      <div id="quiz"></div>
+    </div>
+  </section>
+
+  <section class="card" id="library">
+    <h2>📚 Pelajaran yang sudah jadi</h2>
+    <div id="library-list"><p class="hint">Memuat…</p></div>
+  </section>
+
+  <section class="card note">
+    <h2>Tentang GuruReel</h2>
+    <p>GuruReel mengubah foto halaman buku menjadi video pelajaran animasi berbahasa Indonesia, lengkap dengan kuis dari materi yang sama. Dibangun untuk <b>SLAY HACKS 2026</b>.</p>
+    <p><b>AI yang dipakai:</b> OpenAI <code>gpt-5-mini</code> (membaca foto halaman) dan <code>gpt-4o-mini</code> (menyusun naskah + kuis). Narasi suara: gTTS (gratis). Animasi: HTML deterministik yang direkam jadi video dengan Playwright + ffmpeg.</p>
+    <p><b>Jujur soal batasan:</b> AI hanya memakai materi yang terbaca di foto — bila fotonya buram atau bukan halaman buku, aplikasi akan berkata begitu, bukan mengarang. Kuis ditandai bila ada soal yang perlu ditinjau gurumu. Video yang dihasilkan adalah animasi adegan (teks + diagram), bukan rekaman manusia.</p>
+  </section>
+</main>
+
+<footer>GuruReel · SLAY HACKS 2026 · prototipe — materi contoh ditulis sendiri, bukan salinan buku berhak cipta.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

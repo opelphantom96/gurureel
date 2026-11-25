@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- GuruReel lesson renderer — deterministic timeline.
+     window.LESSON = {title, scenes: [{heading, narration, bullets[], diagram}] }
+     window.renderAt(t) sets every element state as a pure function of t.
+     No CSS animations: capture is frame-exact at any fps. -->
+<html><head><meta charset="utf-8"><style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1280px;height:720px;overflow:hidden;background:#0f2a1d;font-family:Arial,Helvetica,sans-serif;color:#fff}
+  .scene{position:absolute;inset:0;padding:64px 80px;display:none}
+  .scene.active{display:block}
+  .kicker{font-size:22px;letter-spacing:4px;text-transform:uppercase;color:#7ddfa8;margin-bottom:18px}
+  h1{font-size:64px;line-height:1.1;margin-bottom:28px}
+  h2{font-size:52px;line-height:1.15;margin-bottom:26px}
+  .nar{font-size:26px;line-height:1.5;color:#d8f3e3;max-width:980px}
+  .bullets{margin-top:26px}
+  .bullet{font-size:30px;line-height:1.4;padding:14px 20px;margin-bottom:14px;background:rgba(255,255,255,.08);
+    border-left:6px solid #7ddfa8;border-radius:8px;max-width:1050px}
+  .bullet b{color:#ffe08a}
+  .diagram{margin-top:24px;display:flex;gap:18px;align-items:center}
+  .dbox{background:#1d5c38;border-radius:14px;padding:22px 26px;font-size:28px;font-weight:bold;text-align:center;min-width:180px}
+  .darrow{font-size:44px;color:#ffe08a}
+  .formula{margin-top:26px;background:#123524;border:2px solid #7ddfa8;border-radius:14px;
+    padding:26px 34px;font-size:36px;text-align:center;color:#ffe08a}
+  .term{margin-top:24px;font-size:26px;color:#d8f3e3}
+  .term b{color:#ffe08a;font-size:30px}
+  .foot{position:absolute;bottom:28px;left:80px;font-size:18px;color:#9dc8ae}
+  .pageno{position:absolute;bottom:28px;right:80px;font-size:18px;color:#9dc8ae}
+  .bar{position:absolute;bottom:0;left:0;height:8px;background:#7ddfa8}
+  .titlecard{text-align:center;padding-top:190px}
+  .titlecard .logo{font-size:26px;letter-spacing:6px;color:#7ddfa8;margin-bottom:26px}
+  .titlecard h1{font-size:84px}
+  .titlecard .sub{font-size:30px;color:#d8f3e3;margin-top:24px}
+</style></head><body>
+<div id="stage"></div>
+<script>
+let LESSON = null;
+let timeline = []; // [{start, dur, el, items:[{el,at,dur}]}]
+const STAGE = document.getElementById('stage');
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+function build(lesson){
+  LESSON = lesson;
+  STAGE.innerHTML = '';
+  timeline = [];
+  let t = 0;
+  // title card (fixed 4s)
+  const tc = document.createElement('div');
+  tc.className = 'scene titlecard';
+  tc.innerHTML = '<div class="logo">GURUREEL &middot; VIDEO PELAJARAN</div>'
+    + '<h1>' + esc(lesson.title) + '</h1>'
+    + '<div class="sub">' + esc(lesson.subtitle || '') + '</div>';
+  STAGE.appendChild(tc);
+  timeline.push({start: t, dur: 4, el: tc, items: [{el: tc, at: 0, dur: 0.6}]});
+  t += 4;
+  lesson.scenes.forEach((sc, i) => {
+    const dur = sc.dur || 12;
+    const div = document.createElement('div');
+    div.className = 'scene';
+    let inner = '<div class="kicker">' + esc(lesson.title) + ' &middot; Bagian ' + (i+1) + '</div>'
+      + '<h2>' + esc(sc.heading) + '</h2>';
+    if (sc.lead) inner += '<div class="nar" data-anim>' + esc(sc.lead) + '</div>';
+    const items = [];
+    if (sc.bullets && sc.bullets.length) {
+      inner += '<div class="bullets">';
+      sc.bullets.forEach(b => { inner += '<div class="bullet" data-anim>' + b + '</div>'; });
+      inner += '</div>';
+    }
+    if (sc.diagram && sc.diagram.length) {
+      inner += '<div class="diagram" data-anim>';
+      sc.diagram.forEach((d, j) => {
+        if (j > 0) inner += '<div class="darrow">&#8594;</div>';
+        inner += '<div class="dbox">' + esc(d) + '</div>';
+      });
+      inner += '</div>';
+    }
+    if (sc.formula) inner += '<div class="formula" data-anim>' + esc(sc.formula) + '</div>';
+    if (sc.term) inner += '<div class="term" data-anim><b>' + esc(sc.term.name) + '</b> &mdash; ' + esc(sc.term.meaning) + '</div>';
+    inner += '<div class="foot">GuruReel &middot; ' + esc(lesson.title) + '</div>'
+      + '<div class="pageno">' + (i+1) + ' / ' + lesson.scenes.length + '</div>'
+      + '<div class="bar" data-bar style="width:0%"></div>';
+    div.innerHTML = inner;
+    STAGE.appendChild(div);
+    // animate items: heading first, then each [data-anim] staggered 0.7s
+    const anims = div.querySelectorAll('[data-anim]');
+    const entry = {start: t, dur: dur, el: div, items: []};
+    entry.items.push({el: div.querySelector('h2'), at: 0, dur: 0.5});
+    anims.forEach((el, k) => entry.items.push({el: el, at: 0.5 + k * 0.7, dur: 0.5}));
+    timeline.push(entry);
+    t += dur;
+  });
+  window.__duration = t;
+  // outro card (3s)
+  const oc = document.createElement('div');
+  oc.className = 'scene titlecard';
+  oc.innerHTML = '<div class="logo">GURUREEL</div><h1 style="font-size:64px">Selesai. Saatnya kuis!</h1>'
+    + '<div class="sub">Jawab 5 soal dari materi ini di aplikasi GuruReel.</div>';
+  STAGE.appendChild(oc);
+  timeline.push({start: t, dur: 3, el: oc, items: [{el: oc, at: 0, dur: 0.6}]});
+  window.__duration = t + 3;
+  // auto-fit: shrink any scene whose content would collide with the footer
+  document.querySelectorAll('.scene').forEach(div => {
+    // measure while visible (display:none children report 0 height)
+    div.classList.add('active');
+    let bottom = 0;
+    div.querySelectorAll('*').forEach(el => {
+      if (el.classList.contains('foot') || el.classList.contains('pageno')
+          || el.hasAttribute('data-bar')) return;
+      const b = el.offsetTop + el.offsetHeight;
+      if (b > bottom) bottom = b;
+    });
+    if (bottom > 648) {
+      div.style.zoom = Math.max(0.72, 648 / bottom);
+    }
+    div.classList.remove('active');
+  });
+}
+
+function easeOut(p){ return 1 - Math.pow(1 - p, 3); }
+
+window.renderAt = function(t){
+  timeline.forEach((sc, idx) => {
+    const on = t >= sc.start && t < sc.start + sc.dur;
+    sc.el.classList.toggle('active', on);
+    if (!on) return;
+    const lt = t - sc.start;
+    sc.items.forEach(it => {
+      const p = Math.max(0, Math.min(1, (lt - it.at) / it.dur));
+      const e = easeOut(p);
+      it.el.style.opacity = e;
+      it.el.style.transform = 'translateY(' + ((1 - e) * 24) + 'px)';
+    });
+    const bar = sc.el.querySelector('[data-bar]');
+    if (bar) bar.style.width = (lt / sc.dur * 100) + '%';
+    const h2 = sc.el.querySelector('h2');
+    if (h2 && !sc.items.some(i => i.el === h2)) { h2.style.opacity = 1; h2.style.transform = 'none'; }
+  });
+};
+</script></body></html>

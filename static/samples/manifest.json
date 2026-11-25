@@ -1,0 +1,77 @@
+[
+  {
+    "id": "fotosintesis",
+    "mapel": "IPA",
+    "judul": "Fotosintesis",
+    "fakta": [
+      "Fotosintesis mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen",
+      "Fotosintesis berlangsung di daun, di dalam kloroplas",
+      "Klorofil adalah pigmen hijau yang menangkap energi cahaya matahari",
+      "Klorofil memberi warna hijau pada daun",
+      "Hasil fotosintesis berupa glukosa (gula sederhana)",
+      "Glukosa dipakai sebagai sumber energi dan bahan untuk tumbuh",
+      "Oksigen dilepas ke udara melalui stomata",
+      "Stomata adalah pori-pori kecil di permukaan daun"
+    ]
+  },
+  {
+    "id": "pencernaan",
+    "mapel": "IPA",
+    "judul": "Sistem Pencernaan Manusia",
+    "fakta": [
+      "Sistem pencernaan mengubah makanan menjadi zat gizi yang dapat diserap tubuh",
+      "Organ pencernaan: mulut, kerongkongan, lambung, usus halus, usus besar, anus",
+      "Pencernaan dimulai di mulut",
+      "Air liur mengandung enzim amilase yang memecah zat tepung menjadi gula",
+      "Asam lambung dan enzim pepsin di lambung memecah protein",
+      "Sebagian besar penyerapan zat gizi terjadi di usus halus",
+      "Pankreas menghasilkan enzim pencernaan",
+      "Hati menghasilkan cairan empedu"
+    ]
+  },
+  {
+    "id": "pecahan",
+    "mapel": "Matematika",
+    "judul": "Pecahan Senilai",
+    "fakta": [
+      "Pecahan senilai memiliki nilai yang sama meskipun pembilang dan penyebut berbeda",
+      "1/2 senilai dengan 2/4",
+      "Pecahan senilai dicari dengan mengalikan pembilang dan penyebut dengan bilangan yang sama",
+      "Pembilang dan penyebut juga bisa dibagi dengan bilangan yang sama",
+      "1/3 dikali 2/2 menjadi 2/6",
+      "Pecahan senilai dipakai untuk menyamakan penyebut saat menjumlahkan pecahan",
+      "1/2 + 1/4 = 3/4",
+      "Jika pembilang dan penyebut dikali bilangan berbeda, nilai pecahan berubah"
+    ]
+  },
+  {
+    "id": "gaya-gerak",
+    "mapel": "Fisika",
+    "judul": "Gaya dan Gerak",
+    "fakta": [
+      "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak benda",
+      "Gaya dapat membuat benda diam menjadi bergerak dan sebaliknya",
+      "Satuan gaya adalah newton (N)",
+      "Hukum pertama Newton: benda mempertahankan keadaannya (kelembaman/inersia)",
+      "Benda bergerak lurus beraturan tetap bergerak kecuali ada gaya",
+      "Gesekan adalah gaya yang melawan arah gerak",
+      "Gesekan timbul saat dua permukaan bersentuhan",
+      "Rem sepeda bekerja karena gesekan menekan roda"
+    ]
+  },
+  {
+    "id": "siklus-air",
+    "mapel": "IPA",
+    "judul": "Siklus Air",
+    "fakta": [
+      "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus",
+      "Air menguap karena panas matahari (evaporasi)",
+      "Uap air mendingin dan membentuk awan (kondensasi)",
+      "Air jatuh sebagai hujan (presipitasi)",
+      "Sebagian hujan meresap menjadi air tanah",
+      "Sebagian hujan mengalir ke sungai dan kembali ke laut",
+      "Tumbuhan melepas air melalui daun (transpirasi)",
+      "Siklus air menjaga ketersediaan air bersih di bumi"
+    ]
+  }
+]

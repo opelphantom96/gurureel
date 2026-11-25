@@ -1,0 +1,129 @@
+{
+  "title": "Gaya dan Gerak",
+  "subtitle": "Materi Fisika Dasar",
+  "scenes": [
+    {
+      "heading": "Apa itu Gaya?",
+      "lead": "Mari kita pelajari tentang gaya.",
+      "narration": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak suatu benda. Gaya dapat membuat benda yang diam menjadi bergerak, benda yang bergerak menjadi berhenti, atau mengubah arah gerak benda.",
+      "bullets": [
+        "<b>Gaya</b> mengubah gerak benda",
+        "<b>Gaya</b> bisa dorongan atau tarikan",
+        "<b>Satuan gaya</b> adalah newton (N)"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Gaya",
+        "meaning": "dorongan atau tarikan yang dapat mengubah gerak suatu benda"
+      }
+    },
+    {
+      "heading": "Hukum Pertama Newton",
+      "lead": "Sekarang, kita bahas hukum Newton.",
+      "narration": "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya. Benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak, kecuali ada gaya yang bekerja padanya.",
+      "bullets": [
+        "<b>Hukum pertama Newton</b> tentang kelembaman",
+        "<b>Kelembaman</b> adalah sifat benda",
+        "<b>Inersia</b> mempertahankan keadaan benda"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Hukum pertama Newton",
+        "meaning": "benda cenderung mempertahankan keadaannya"
+      }
+    },
+    {
+      "heading": "Peran Gesekan",
+      "lead": "Mari kita lihat gesekan dalam gerak.",
+      "narration": "Gesekan adalah gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan. Gesekan membuat benda melambat, seperti rem sepeda yang menekan roda.",
+      "bullets": [
+        "<b>Gesekan</b> melawan arah gerak",
+        "<b>Gesekan</b> timbul saat permukaan bersentuhan",
+        "<b>Contoh</b>: rem sepeda"
+      ],
+      "diagram": [],
+      "formula": "Satuan gaya adalah newton, disingkat N.",
+      "term": {
+        "name": "Gesekan",
+        "meaning": "gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa yang dimaksud dengan gaya?",
+      "pilihan": [
+        "Dorongan atau tarikan",
+        "Hukum gerak",
+        "Kecepatan benda",
+        "Arah benda"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak benda."
+    },
+    {
+      "pertanyaan": "Apa satuan gaya?",
+      "pilihan": [
+        "Kilogram",
+        "Newton",
+        "Joule",
+        "Meter"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Satuan gaya adalah newton, disingkat N."
+    },
+    {
+      "pertanyaan": "Apa yang dinyatakan oleh hukum pertama Newton?",
+      "pilihan": [
+        "Benda selalu bergerak",
+        "Benda cenderung mempertahankan keadaan",
+        "Gaya selalu ada",
+        "Benda tidak bisa berhenti"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi tanpa gesekan?",
+      "pilihan": [
+        "Benda tidak bergerak",
+        "Benda melambat",
+        "Benda tergelincir",
+        "Benda berhenti"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Tanpa gesekan, benda akan tergelincir karena tidak ada gaya yang melawan."
+    },
+    {
+      "pertanyaan": "Apa yang dimaksud dengan kelembaman?",
+      "pilihan": [
+        "Gaya yang bekerja",
+        "Sifat benda mempertahankan keadaan",
+        "Arah gerak benda",
+        "Kecepatan benda"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Kelembaman adalah sifat benda yang mempertahankan keadaannya."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1450,
+    "completion_tokens": 873,
+    "total_tokens": 2323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": []
+}

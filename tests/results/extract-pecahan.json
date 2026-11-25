@@ -1,0 +1,51 @@
+{
+  "judul": "Pecahan Senilai",
+  "mata_pelajaran": "Matematika",
+  "ringkasan": "Halaman ini menjelaskan pengertian pecahan senilai, cara menemukannya dengan mengalikan atau membagi pembilang dan penyebut dengan bilangan yang sama, serta penggunaannya untuk menyamakan penyebut saat menjumlahkan atau mengurangkan pecahan.",
+  "poin_penting": [
+    "Pecahan senilai memiliki nilai yang sama meskipun pembilang dan penyebut berbeda.",
+    "Contohnya, satu per dua sama nilainya dengan dua per empat.",
+    "Untuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "Misalnya satu per tiga dikali dua per dua menjadi dua per enam.",
+    "Pecahan senilai dipakai untuk menyamakan penyebut saat menjumlahkan atau mengurangkan pecahan.",
+    "Pembilang dan penyebut juga bisa dibagi dengan bilangan yang sama."
+  ],
+  "istilah": [
+    {
+      "istilah": "Pecahan senilai",
+      "arti": "dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda"
+    },
+    {
+      "istilah": "Pembilang dan penyebut",
+      "arti": "bagian pecahan yang harus dikali atau dibagi dengan bilangan yang sama agar nilainya tidak berubah"
+    },
+    {
+      "istilah": "Menyamakan penyebut",
+      "arti": "mengubah penyebut agar sama sehingga pecahan dapat dijumlahkan atau dikurangkan"
+    }
+  ],
+  "rumus_atau_contoh": [
+    "Misalnya satu per tiga dikali dua per dua menjadi dua per enam.",
+    "Contoh: satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat.",
+    "1/2 senilai dengan 2/4",
+    "1/2 = 2/4 = 3/6"
+  ],
+  "teks_terbaca": "Pecahan Senilai\n\nPecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda. Contohnya, satu per dua sama nilainya dengan dua per empat, karena keduanya menyatakan setengah bagian.\n\nUntuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama. Misalnya satu per tiga dikali dua per dua menjadi dua per enam. Pembilang dan penyebut harus dikali atau dibagi dengan bilangan yang sama, jika tidak nilainya berubah.\n\nPecahan senilai dipakai untuk menyamakan penyebut saat menjumlahkan atau mengurangkan pecahan. Contoh: satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat.\n\nHal penting\n\n• Pecahan senilai memiliki nilai yang sama meskipun pembilang dan penyebut berbeda\n• 1/2 senilai dengan 2/4\n• Pecahan senilai dicari dengan mengalikan pembilang dan penyebut dengan bilangan yang sama\n• Pembilang dan penyebut juga bisa dibagi dengan bilangan yang sama\n\n1/2 = 2/4 = 3/6",
+  "model": "gpt-5-mini-2025-08-07",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 2888,
+    "total_tokens": 4791,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2240,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

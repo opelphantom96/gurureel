@@ -1,0 +1,54 @@
+{
+  "judul": "Siklus Air",
+  "mata_pelajaran": "IPA",
+  "ringkasan": "Halaman ini menjelaskan siklus air sebagai perputaran air di bumi yang melibatkan evaporasi, kondensasi, presipitasi, dan transpirasi serta peranannya dalam menjaga ketersediaan air bersih.",
+  "poin_penting": [
+    "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus.",
+    "Air dari laut, sungai, dan danau menguap karena panas matahari.",
+    "Uap air naik ke udara dan mendingin, lalu membentuk awan.",
+    "Ketika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan.",
+    "Hujan yang jatuh di daratan sebagian meresap ke dalam tanah menjadi air tanah, sebagian lagi mengalir ke sungai dan kembali ke laut.",
+    "Tumbuhan juga berperan: air yang diserap akar dilepas lagi ke udara melalui daun, proses ini disebut transpirasi."
+  ],
+  "istilah": [
+    {
+      "istilah": "Siklus air",
+      "arti": "perputaran air di bumi yang terjadi terus-menerus"
+    },
+    {
+      "istilah": "Evaporasi",
+      "arti": "proses air menguap karena panas matahari"
+    },
+    {
+      "istilah": "Kondensasi",
+      "arti": "uap air naik ke udara dan mendingin lalu membentuk awan"
+    },
+    {
+      "istilah": "Presipitasi",
+      "arti": "proses jatuhnya air hujan"
+    },
+    {
+      "istilah": "Transpirasi",
+      "arti": "air yang diserap akar dilepas lagi ke udara melalui daun"
+    }
+  ],
+  "rumus_atau_contoh": [],
+  "teks_terbaca": "Siklus Air\n\nSiklus air adalah perputaran air di bumi yang terjadi terus-menerus. Air dari laut, sungai, dan danau menguap karena panas matahari. Uap air naik ke udara dan mendingin, lalu membentuk awan. Proses ini disebut evaporasi dan kondensasi.\n\nKetika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan. Hujan yang jatuh di daratan sebagian meresap ke dalam tanah menjadi air tanah, sebagian lagi mengalir ke sungai dan kembali ke laut. Proses jatuhnya air hujan disebut presipitasi.\n\nSiklus air menjaga ketersediaan air bersih di bumi. Tanpa siklus ini, air akan habis dipakai dan tidak pernah kembali. Tumbuhan juga berperan: air yang diserap akar dilepas lagi ke udara melalui daun, proses ini disebut transpirasi.\n\nHal penting\n\n• Siklus air adalah perputaran air di bumi yang terjadi terus-menerus\n• Air menguap karena panas matahari (evaporasi)\n• Uap air mendingin dan membentuk awan (kondensasi)\n• Air jatuh sebagai hujan (presipitasi)",
+  "model": "gpt-5-mini-2025-08-07",
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 1697,
+    "total_tokens": 3600,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1088,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}
