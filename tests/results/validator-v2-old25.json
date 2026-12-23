@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-23",
+  "validator": "lesson.py validate_detailed (arithmetic + adjudicator gpt-4o-mini temp 0 + grounding)",
+  "summary": {
+    "defective_total": 2,
+    "defective_caught": 2,
+    "caught": [
+      "pecahan Q3",
+      "siklus-air Q4"
+    ],
+    "good_total": 23,
+    "false_positives": 2,
+    "false_positive_questions": [
+      "pecahan Q2",
+      "siklus-air Q2"
+    ]
+  },
+  "per_lesson": {
+    "fotosintesis": {
+      "problems": [],
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Hasil fotosintesis adalah glukosa dan oksigen.",
+          "Fotosintesis berlangsung di daun, tepatnya di kloroplas.",
+          "Fungsi klorofil adalah menangkap energi cahaya.",
+          "Tanpa klorofil, tumbuhan tidak dapat berfotosintesis.",
+          "Oksigen adalah yang dilepas ke udara selama fotosintesis."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1400,
+          "completion_tokens": 201,
+          "total_tokens": 1601,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quiz": [
+        {
+          "pertanyaan": "Apa yang dihasilkan dari fotosintesis?",
+          "pilihan": [
+            "Glukosa dan oksigen",
+            "Karbon dioksida dan air",
+            "Hidrogen dan nitrogen",
+            "Gula dan garam"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Hasil fotosintesis adalah glukosa dan oksigen."
+        },
+        {
+          "pertanyaan": "Di mana fotosintesis berlangsung?",
+          "pilihan": [
+            "Di akar",
+            "Di batang",
+            "Di daun",
+            "Di bunga"
+          ],
+          "jawaban_benar": 2,
+          "penjelasan": "Fotosintesis berlangsung di dalam daun, tepatnya di kloroplas."
+        },
+        {
+          "pertanyaan": "Apa fungsi klorofil?",
+          "pilihan": [
+            "Memberi warna merah pada daun",
+            "Menangkap energi cahaya",
+            "Menghasilkan karbon dioksida",
+            "Menyimpan air"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Klorofil menangkap energi cahaya matahari untuk fotosintesis."
+        },
+        {
+          "pertanyaan": "Apa yang terjadi tanpa klorofil?",
+          "pilihan": [
+            "Tumbuhan tidak bisa berfotosintesis",
+            "Tumbuhan tumbuh lebih cepat",
+            "Tumbuhan menghasilkan lebih banyak oksigen",
+            "Tumbuhan menjadi lebih hijau"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Tanpa klorofil, tumbuhan tidak dapat berfotosintesis."
+        },
+        {
+          "pertanyaan": "Apa yang dilepas ke udara selama fotosintesis?",
+          "pilihan": [
+            "Karbon dioksida",
+            "Oksigen",
+            "Air",
+            "Glukosa"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Oksigen yang dihasilkan fotosintesis dilepas ke udara melalui stomata."
+        }
+      ]
+    },
+    "pencernaan": {
+      "problems": [],
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "reasons": [
+          "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi.",
+          "Pencernaan dimulai di mulut.",
+          "Amilase adalah enzim dalam air liur.",
+          "Asam lambung mencerna makanan.",
+          "Sebagian besar penyerapan zat gizi terjadi di usus halus."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1406,
+          "completion_tokens": 199,
+          "total_tokens": 1605,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quiz": [
+        {
+          "pertanyaan": "Apa yang dimaksud dengan sistem pencernaan manusia?",
+          "pilihan": [
+            "Rangkaian organ untuk mengubah makanan",
+            "Proses mengunyah makanan",
+            "Zat yang dicerna di lambung",
+            "Organ yang menyerap air"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi."
+        },
+        {
+          "pertanyaan": "Di mana pencernaan makanan dimulai?",
+          "pilihan": [
+            "Di lambung",
+            "Di usus halus",
+            "Di mulut",
+            "Di kerongkongan"
+          ],
+          "jawaban_benar": 2,
+          "penjelasan": "Pencernaan dimulai di mulut, di mana makanan dikunyah."
+        },
+        {
+          "pertanyaan": "Enzim apa yang terdapat dalam air liur?",
+          "pilihan": [
+            "Pepsin",
+            "Amilase",
+            "Asam lambung",
+            "Empedu"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Air liur mengandung enzim amilase yang memecah zat tepung."
+        },
+        {
+          "pertanyaan": "Apa fungsi asam lambung?",
+          "pilihan": [
+            "Mencerna makanan",
+            "Menyerap zat gizi",
+            "Mengunyah makanan",
+            "Menghasilkan empedu"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Asam lambung berfungsi untuk mencerna makanan di lambung."
+        },
+        {
+          "pertanyaan": "Di mana sebagian besar penyerapan zat gizi terjadi?",
+          "pilihan": [
+            "Di lambung",
+            "Di usus besar",
+            "Di usus halus",
+            "Di mulut"
+          ],
+          "jawaban_benar": 2,
+          "penjelasan": "Sebagian besar penyerapan zat gizi terjadi di usus halus."
+        }
+      ]
+    },
+    "pecahan": {
+      "problems": [
+        "soal 3 ambigu aritmetika: 2 pilihan bernilai benar (0='1/2 = 2/4', 3='1/5 = 2/10')",
+        "soal 2 ambigu menurut adjudikator: 2 pilihan BENAR (0='Mengalikan pembilang dan penyebut', 3='Membagi pecahan') — Menemukan pecahan senilai dapat dilakukan dengan mengalikan atau membagi pembilang dan penyebut.",
+        "soal 3 ambigu menurut adjudikator: 2 pilihan BENAR (0='1/2 = 2/4', 3='1/5 = 2/10') — 1/2 = 2/4 dan 1/5 = 2/10 adalah contoh pecahan senilai."
+      ],
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          true,
+          false,
+          false,
+          false
+        ]
+      ],
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            false,
+            true
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Pecahan senilai adalah pecahan dengan nilai yang sama.",
+          "Menemukan pecahan senilai dapat dilakukan dengan mengalikan atau membagi pembilang dan penyebut.",
+          "1/2 = 2/4 dan 1/5 = 2/10 adalah contoh pecahan senilai.",
+          "Menyamakan penyebut berarti mengubah penyebut agar sama.",
+          "Hasil dari 1/2 + 1/4 adalah 3/4."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1401,
+          "completion_tokens": 223,
+          "total_tokens": 1624,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quiz": [
+        {
+          "pertanyaan": "Apa itu pecahan senilai?",
+          "pilihan": [
+            "Pecahan dengan nilai yang sama",
+            "Pecahan dengan penyebut yang sama",
+            "Pecahan yang lebih besar",
+            "Pecahan yang lebih kecil"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Pecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama."
+        },
+        {
+          "pertanyaan": "Bagaimana cara menemukan pecahan senilai?",
+          "pilihan": [
+            "Mengalikan pembilang dan penyebut",
+            "Menjumlahkan pecahan",
+            "Mengurangkan pecahan",
+            "Membagi pecahan"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Untuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama."
+        },
+        {
+          "pertanyaan": "Contoh pecahan senilai mana yang benar?",
+          "pilihan": [
+            "1/2 = 2/4",
+            "1/3 = 2/5",
+            "1/4 = 3/8",
+            "1/5 = 2/10"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "1/2 sama dengan 2/4, keduanya adalah pecahan senilai."
+        },
+        {
+          "pertanyaan": "Apa yang dimaksud dengan menyamakan penyebut?",
+          "pilihan": [
+            "Mengubah penyebut agar sama",
+            "Menjumlahkan pecahan",
+            "Mengalikan pecahan",
+            "Membagi pecahan"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Menyamakan penyebut adalah mengubah penyebut agar sama sehingga pecahan dapat dijumlahkan atau dikurangkan."
+        },
+        {
+          "pertanyaan": "Apa hasil dari 1/2 + 1/4?",
+          "pilihan": [
+            "3/4",
+            "1/4",
+            "1/2",
+            "2/4"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Hasil dari 1/2 + 1/4 adalah 3/4 setelah menyamakan penyebut."
+        }
+      ]
+    },
+    "gaya-gerak": {
+      "problems": [],
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Gaya adalah dorongan atau tarikan.",
+          "Satuan gaya adalah newton (N).",
+          "Hukum pertama Newton menyatakan benda cenderung mempertahankan keadaannya.",
+          "Tanpa gesekan, benda akan tergelincir.",
+          "Kelembaman adalah sifat benda yang mempertahankan keadaannya."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1388,
+          "completion_tokens": 193,
+          "total_tokens": 1581,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quiz": [
+        {
+          "pertanyaan": "Apa yang dimaksud dengan gaya?",
+          "pilihan": [
+            "Dorongan atau tarikan",
+            "Hukum gerak",
+            "Kecepatan benda",
+            "Arah benda"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak benda."
+        },
+        {
+          "pertanyaan": "Apa satuan gaya?",
+          "pilihan": [
+            "Kilogram",
+            "Newton",
+            "Joule",
+            "Meter"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Satuan gaya adalah newton, disingkat N."
+        },
+        {
+          "pertanyaan": "Apa yang dinyatakan oleh hukum pertama Newton?",
+          "pilihan": [
+            "Benda selalu bergerak",
+            "Benda cenderung mempertahankan keadaan",
+            "Gaya selalu ada",
+            "Benda tidak bisa berhenti"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya."
+        },
+        {
+          "pertanyaan": "Apa yang terjadi tanpa gesekan?",
+          "pilihan": [
+            "Benda tidak bergerak",
+            "Benda melambat",
+            "Benda tergelincir",
+            "Benda berhenti"
+          ],
+          "jawaban_benar": 2,
+          "penjelasan": "Tanpa gesekan, benda akan tergelincir karena tidak ada gaya yang melawan."
+        },
+        {
+          "pertanyaan": "Apa yang dimaksud dengan kelembaman?",
+          "pilihan": [
+            "Gaya yang bekerja",
+            "Sifat benda mempertahankan keadaan",
+            "Arah gerak benda",
+            "Kecepatan benda"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Kelembaman adalah sifat benda yang mempertahankan keadaannya."
+        }
+      ]
+    },
+    "siklus-air": {
+      "problems": [
+        "soal 4 jawaban benar tidak berdasar materi: 'Menghasilkan uap air'",
+        "soal 2 ambigu menurut adjudikator: 2 pilihan BENAR (1='Menjadi uap air', 3='Menjadi awan') — Air menguap menjadi uap air dan membentuk awan."
+      ],
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            true
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Siklus air adalah perputaran air di bumi.",
+          "Air menguap menjadi uap air dan membentuk awan.",
+          "Presipitasi adalah proses jatuhnya air hujan.",
+          "Tumbuhan menghasilkan uap air melalui transpirasi.",
+          "Setelah awan jenuh, air jatuh sebagai hujan."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1337,
+          "completion_tokens": 194,
+          "total_tokens": 1531,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quiz": [
+        {
+          "pertanyaan": "Apa itu siklus air?",
+          "pilihan": [
+            "Perputaran air di bumi",
+            "Proses fotosintesis",
+            "Penguapan air",
+            "Pembentukan awan"
+          ],
+          "jawaban_benar": 0,
+          "penjelasan": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus."
+        },
+        {
+          "pertanyaan": "Apa yang terjadi saat air menguap?",
+          "pilihan": [
+            "Menjadi air tanah",
+            "Menjadi uap air",
+            "Menjadi hujan",
+            "Menjadi awan"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Air menguap karena panas matahari dan menjadi uap air."
+        },
+        {
+          "pertanyaan": "Apa yang dimaksud dengan presipitasi?",
+          "pilihan": [
+            "Air menguap",
+            "Air jatuh sebagai hujan",
+            "Uap membentuk awan",
+            "Air meresap ke tanah"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Presipitasi adalah proses jatuhnya air hujan."
+        },
+        {
+          "pertanyaan": "Apa peran tumbuhan dalam siklus air?",
+          "pilihan": [
+            "Menyerap air tanah",
+            "Menghasilkan uap air",
+            "Membentuk awan",
+            "Mengalirkan air ke laut"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Tumbuhan melepaskan air yang diserap akar ke udara melalui daun."
+        },
+        {
+          "pertanyaan": "Apa yang terjadi setelah awan jenuh?",
+          "pilihan": [
+            "Air menguap",
+            "Air jatuh sebagai hujan",
+            "Uap membentuk awan",
+            "Air meresap ke tanah"
+          ],
+          "jawaban_benar": 1,
+          "penjelasan": "Setelah awan jenuh, air jatuh kembali ke bumi sebagai hujan."
+        }
+      ]
+    }
+  }
+}

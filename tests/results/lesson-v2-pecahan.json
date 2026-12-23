@@ -1,0 +1,351 @@
+{
+  "title": "Pecahan Senilai",
+  "subtitle": "Materi Matematika",
+  "scenes": [
+    {
+      "heading": "Apa Itu Pecahan Senilai?",
+      "lead": "Mari kita pelajari tentang pecahan senilai.",
+      "narration": "Pecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda. Contohnya, satu per dua sama nilainya dengan dua per empat.",
+      "bullets": [
+        "<b>Pecahan senilai</b> memiliki nilai yang sama",
+        "<b>Contoh:</b> 1/2 = 2/4"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Pecahan senilai",
+        "meaning": "Dua pecahan atau lebih yang memiliki nilai yang sama."
+      }
+    },
+    {
+      "heading": "Cara Menemukan Pecahan Senilai",
+      "lead": "Bagaimana cara kita menemukan pecahan senilai?",
+      "narration": "Untuk menemukan pecahan senilai, kita bisa mengalikan atau membagi pembilang dan penyebut dengan bilangan yang sama. Misalnya, satu per tiga dikali dua per dua menjadi dua per enam.",
+      "bullets": [
+        "<b>Kali atau bagi</b> dengan bilangan yang sama",
+        "<b>Contoh:</b> 1/3 x 2/2 = 2/6"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Pembilang",
+        "meaning": "Angka di atas garis pecahan."
+      }
+    },
+    {
+      "heading": "Contoh Pecahan Senilai",
+      "lead": "Mari kita lihat contoh pecahan senilai.",
+      "narration": "Contoh pecahan senilai adalah satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat. Ini menunjukkan bagaimana pecahan senilai digunakan dalam penjumlahan.",
+      "bullets": [
+        "<b>Contoh:</b> 1/2 + 1/4",
+        "<b>Hasil:</b> 3/4"
+      ],
+      "diagram": [],
+      "formula": "1/2 + 1/4 = 3/4",
+      "term": {
+        "name": "Penyebut",
+        "meaning": "Angka di bawah garis pecahan."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa itu pecahan senilai?",
+      "pilihan": [
+        "Dua pecahan dengan nilai sama",
+        "Pecahan yang berbeda nilainya",
+        "Pecahan dengan penyebut sama",
+        "Pecahan yang tidak dapat disamakan"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Pecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama."
+    },
+    {
+      "pertanyaan": "Bagaimana cara menemukan pecahan senilai?",
+      "pilihan": [
+        "Mengalikan pembilang dan penyebut",
+        "Menjumlahkan pecahan",
+        "Mengurangi pecahan",
+        "Membagi pecahan dengan bilangan berbeda"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Pecahan senilai dicari dengan mengalikan pembilang dan penyebut dengan bilangan yang sama."
+    },
+    {
+      "pertanyaan": "Contoh pecahan senilai yang benar?",
+      "pilihan": [
+        "1/2 = 2/4",
+        "1/3 = 2/5",
+        "3/4 = 1/2",
+        "2/3 = 4/5"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "1/2 senilai dengan 2/4 karena keduanya memiliki nilai yang sama."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi jika pembilang dan penyebut tidak dikali dengan bilangan sama?",
+      "pilihan": [
+        "Nilainya tetap sama",
+        "Nilainya berubah",
+        "Menjadi pecahan senilai",
+        "Tidak ada perubahan"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Jika tidak dikali atau dibagi dengan bilangan yang sama, nilainya berubah."
+    },
+    {
+      "pertanyaan": "Jika 1/2 ditambah 1/4, berapa hasilnya?",
+      "pilihan": [
+        "1/4",
+        "3/4",
+        "1/3",
+        "2/3"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Hasil dari 1/2 + 1/4 adalah 3/4, yang merupakan pecahan senilai."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 990,
+    "completion_tokens": 91,
+    "total_tokens": 1081,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 2,
+  "_validation_problems": [],
+  "_validation_history": [
+    {
+      "attempt": 1,
+      "kind": "generation",
+      "problems": [
+        "soal 5 ambigu menurut adjudikator: 2 pilihan BENAR (1='3/4', 3='2/4') — Hasil dari 1/2 + 1/4 adalah 3/4 dan juga sama dengan 2/4."
+      ],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 905,
+        "total_tokens": 2312,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            true
+          ]
+        ],
+        "reasons": [
+          "Pecahan senilai adalah dua pecahan dengan nilai yang sama.",
+          "Pecahan senilai dicari dengan mengalikan pembilang dan penyebut.",
+          "1/2 senilai dengan 2/4.",
+          "Jika pembilang dan penyebut tidak dikali dengan bilangan sama, nilainya berubah.",
+          "Hasil dari 1/2 + 1/4 adalah 3/4 dan juga sama dengan 2/4."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1250,
+          "completion_tokens": 217,
+          "total_tokens": 1467,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          false,
+          true,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "attempt": 2,
+      "kind": "question-repair",
+      "problems": [],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 990,
+        "completion_tokens": 91,
+        "total_tokens": 1081,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Pecahan senilai adalah dua pecahan dengan nilai yang sama.",
+          "Pecahan senilai ditemukan dengan mengalikan pembilang dan penyebut.",
+          "1/2 dan 2/4 adalah contoh pecahan senilai.",
+          "Jika pembilang dan penyebut tidak dikali dengan bilangan sama, nilainya berubah.",
+          "Hasil dari 1/2 ditambah 1/4 adalah 3/4."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1254,
+          "completion_tokens": 213,
+          "total_tokens": 1467,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          false,
+          true,
+          false,
+          false
+        ]
+      ]
+    }
+  ],
+  "_validation_attempts": 2
+}

@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """GuruReel — extract lesson material from a photo of a textbook page.
 
-Calls the OpenAI vision helper (gpt-5-mini, detail high — proven live in
-PanenAI) and returns validated structured JSON. The model is instructed to
+Calls the OpenAI vision helper (gpt-4o-mini, detail high) and returns
+validated structured JSON. The original primary model gpt-5-mini was
+deprecated by OpenAI (observed 23 Dec 2026: model_not_found on every call,
+extraction silently fell back to gpt-4o-mini after 3 wasted retries), so
+gpt-4o-mini is now the default; see tests/test_report.md retest section. The model is instructed to
 extract ONLY what is visible on the page; nothing invented.
 
 Output (stdout JSON):
@@ -25,7 +28,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 VISION_HELPER = os.path.expanduser(
     "~/workspace/custom-connectors/custom.openai/bin/openai-vision.py")
-DEFAULT_MODEL = "gpt-5-mini"
+DEFAULT_MODEL = "gpt-4o-mini"
 
 PROMPT = """Kamu adalah asisten yang mengekstrak materi pelajaran dari SATU foto halaman buku paket sekolah (Bahasa Indonesia).
 

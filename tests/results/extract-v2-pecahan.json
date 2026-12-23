@@ -1,0 +1,47 @@
+{
+  "judul": "Pecahan Senilai",
+  "mata_pelajaran": "Matematika",
+  "ringkasan": "Halaman ini membahas tentang pecahan senilai, yaitu dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda.",
+  "poin_penting": [
+    "Pecahan senilai memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda.",
+    "1/2 senilai dengan 2/4.",
+    "Pecahan senilai dicari dengan mengalikan pembilang dan penyebut dengan bilangan yang sama.",
+    "Pembilang dan penyebut juga bisa dibagi dengan bilangan yang sama.",
+    "Contoh: satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat."
+  ],
+  "istilah": [
+    {
+      "istilah": "Pecahan senilai",
+      "arti": "Dua pecahan atau lebih yang memiliki nilai yang sama."
+    },
+    {
+      "istilah": "Pembilang",
+      "arti": "Angka di atas garis pecahan."
+    },
+    {
+      "istilah": "Penyebut",
+      "arti": "Angka di bawah garis pecahan."
+    }
+  ],
+  "rumus_atau_contoh": [
+    "1/2 = 2/4 = 3/6"
+  ],
+  "teks_terbaca": "Pecahan senilai adalah dua pecahan atau lebih yang memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda. Contohnya, satu per dua sama nilainya dengan dua per empat, karena keduanya menyatakan setengah bagian.\n\nUntuk menemukan pecahan senilai, kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama. Misalnya satu per tiga dikali dua per dua menjadi dua per enam. Pembilang dan penyebut harus dikali atau dibagi dengan bilangan yang sama, jika tidak nilainya berubah.\n\nPecahan senilai dipakai untuk menyamakan penyebut saat menjumlahkan atau mengurangkan pecahan. Contoh: satu per dua ditambah satu per empat sama dengan dua per empat ditambah satu per empat, yaitu tiga per empat.\n\nHal penting\n\n• Pecahan senilai memiliki nilai yang sama meskipun pembilang dan penyebutnya berbeda\n• 1/2 senilai dengan 2/4\n• Pecahan senilai dicari dengan mengalikan pembilang dan penyebut dengan bilangan yang sama\n• Pembilang dan penyebut juga bisa dibagi dengan bilangan yang sama.",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "prompt_tokens": 25880,
+    "completion_tokens": 555,
+    "total_tokens": 26435,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

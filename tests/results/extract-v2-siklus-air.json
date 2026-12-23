@@ -1,0 +1,52 @@
+{
+  "judul": "Siklus Air",
+  "mata_pelajaran": "IPA",
+  "ringkasan": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus.",
+  "poin_penting": [
+    "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus.",
+    "Air dari laut, sungai, dan danau menguap karena panas matahari.",
+    "Uap air naik ke udara dan mendingin, lalu membentuk awan.",
+    "Proses ini disebut evaporasi dan kondensasi.",
+    "Ketika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan.",
+    "Hujan yang jatuh di daratan sebagian meresap ke dalam tanah menjadi air tanah.",
+    "Sebagian lagi mengalir ke sungai dan kembali ke laut.",
+    "Proses jatuhnya air hujan disebut presipitasi."
+  ],
+  "istilah": [
+    {
+      "istilah": "evaporasi",
+      "arti": "Air menguap karena panas matahari."
+    },
+    {
+      "istilah": "kondensasi",
+      "arti": "Uap air mendingin dan membentuk awan."
+    },
+    {
+      "istilah": "presipitasi",
+      "arti": "Air jatuh sebagai hujan."
+    },
+    {
+      "istilah": "transpirasi",
+      "arti": "Air yang diserap akar dilepas lagi ke udara melalui daun."
+    }
+  ],
+  "rumus_atau_contoh": [],
+  "teks_terbaca": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus. Air dari laut, sungai, dan danau menguap karena panas matahari. Uap air naik ke udara dan mendingin, lalu membentuk awan. Proses ini disebut evaporasi dan kondensasi.\n\nKetika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan. Hujan yang jatuh di daratan sebagian meresap ke dalam tanah menjadi air tanah, sebagian lagi mengalir ke sungai dan kembali ke laut. Proses jatuhnya air hujan disebut presipitasi.\n\nSiklus air menjaga ketersediaan air bersih di bumi. Tanpa siklus ini, air akan habis dipakai dan tidak pernah kembali. Tumbuhan juga berperan: air yang diserap akar dilepas lagi ke udara melalui daun, proses ini disebut transpirasi.\n\nHal penting\n• Siklus air adalah perputaran air di bumi yang terjadi terus-menerus\n• Air menguap karena panas matahari (evaporasi)\n• Uap air mendingin dan membentuk awan (kondensasi)\n• Air jatuh sebagai hujan (presipitasi)",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "prompt_tokens": 25880,
+    "completion_tokens": 608,
+    "total_tokens": 26488,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

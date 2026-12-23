@@ -1,0 +1,351 @@
+{
+  "title": "Gaya dan Gerak",
+  "subtitle": "Pelajaran Fisika",
+  "scenes": [
+    {
+      "heading": "Apa itu Gaya?",
+      "lead": "Mari kita pelajari tentang gaya.",
+      "narration": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak suatu benda. Gaya dapat membuat benda yang diam menjadi bergerak, benda yang bergerak menjadi berhenti, atau mengubah arah gerak benda.",
+      "bullets": [
+        "<b>Gaya</b> mengubah gerak benda",
+        "<b>Satuan gaya</b> adalah newton (N)"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Gaya",
+        "meaning": "Dorongan atau tarikan yang dapat mengubah gerak suatu benda."
+      }
+    },
+    {
+      "heading": "Hukum Pertama Newton",
+      "lead": "Sekarang, kita bahas hukum Newton.",
+      "narration": "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya. Benda diam tetap diam dan benda bergerak lurus beraturan tetap bergerak, kecuali ada gaya yang bekerja padanya.",
+      "bullets": [
+        "<b>Hukum pertama Newton</b>: benda mempertahankan keadaannya",
+        "<b>Kelembaman</b> adalah sifat ini"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Hukum pertama Newton",
+        "meaning": "Benda mempertahankan keadaannya (kelembaman/inersia)."
+      }
+    },
+    {
+      "heading": "Peran Gesekan",
+      "lead": "Mari kita lihat gesekan dalam gerak.",
+      "narration": "Gesekan adalah gaya yang melawan arah gerak dan timbul saat dua permukaan bersentuhan. Gesekan membuat benda melambat, seperti rem sepeda yang menekan roda.",
+      "bullets": [
+        "<b>Gesekan</b> melawan arah gerak",
+        "<b>Tanpa gesekan</b>, kita tergelincir"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Gesekan",
+        "meaning": "Gaya yang melawan arah gerak saat dua permukaan bersentuhan."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa yang dimaksud dengan gaya?",
+      "pilihan": [
+        "Dorongan atau tarikan",
+        "Hukum gerak",
+        "Satuan gaya",
+        "Benda yang bergerak"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak suatu benda."
+    },
+    {
+      "pertanyaan": "Apa satuan gaya?",
+      "pilihan": [
+        "Kilogram",
+        "Newton",
+        "Joule",
+        "Meter"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Satuan gaya adalah newton, disingkat N."
+    },
+    {
+      "pertanyaan": "Apa yang dinyatakan oleh hukum pertama Newton?",
+      "pilihan": [
+        "Benda bergerak selalu berhenti",
+        "Benda mempertahankan keadaannya",
+        "Gaya selalu bekerja",
+        "Gesekan selalu ada"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Hukum pertama Newton menyatakan bahwa benda cenderung mempertahankan keadaannya."
+    },
+    {
+      "pertanyaan": "Apa yang akan terjadi pada benda jika tidak ada gaya gesekan yang bekerja padanya?",
+      "pilihan": [
+        "Benda akan terus bergerak tanpa henti",
+        "Benda akan berhenti secara tiba-tiba",
+        "Benda akan melambat dengan cepat",
+        "Benda akan terlempar ke atas"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Tanpa gesekan, benda akan terus bergerak sesuai dengan hukum pertama Newton, yang menyatakan bahwa benda cenderung mempertahankan keadaannya."
+    },
+    {
+      "pertanyaan": "Apa yang dimaksud dengan kelembaman?",
+      "pilihan": [
+        "Gaya yang bekerja",
+        "Sifat benda untuk bergerak",
+        "Sifat benda mempertahankan keadaan",
+        "Satuan gaya"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Kelembaman adalah sifat benda untuk mempertahankan keadaan diam atau geraknya."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1101,
+    "completion_tokens": 119,
+    "total_tokens": 1220,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": [],
+  "_validation_history": [
+    {
+      "attempt": 1,
+      "kind": "generation",
+      "problems": [
+        "soal 4 ambigu menurut adjudikator: 2 pilihan BENAR (0='Benda bergerak lebih cepat', 1='Kita tidak bisa berjalan') — Tanpa gesekan, benda bergerak lebih cepat dan kita tidak bisa berjalan."
+      ],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 1533,
+        "completion_tokens": 824,
+        "total_tokens": 2357,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "reasons": [
+          "Gaya adalah dorongan atau tarikan.",
+          "Satuan gaya adalah newton.",
+          "Hukum pertama Newton menyatakan benda mempertahankan keadaannya.",
+          "Tanpa gesekan, benda bergerak lebih cepat dan kita tidak bisa berjalan.",
+          "Kelembaman adalah sifat benda untuk mempertahankan keadaan."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1313,
+          "completion_tokens": 190,
+          "total_tokens": 1503,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "attempt": 2,
+      "kind": "question-repair",
+      "problems": [],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 1101,
+        "completion_tokens": 119,
+        "total_tokens": 1220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ]
+        ],
+        "reasons": [
+          "Gaya adalah dorongan atau tarikan.",
+          "Satuan gaya adalah newton.",
+          "Hukum pertama Newton menyatakan benda mempertahankan keadaannya.",
+          "Tanpa gaya gesekan, benda akan terus bergerak.",
+          "Kelembaman adalah sifat benda untuk mempertahankan keadaan."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1339,
+          "completion_tokens": 186,
+          "total_tokens": 1525,
+          "prompt_tokens_details": {
+            "cached_tokens": 1024,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "_validation_attempts": 2
+}

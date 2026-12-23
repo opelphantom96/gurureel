@@ -1,0 +1,246 @@
+{
+  "title": "Proses Fotosintesis",
+  "subtitle": "Belajar tentang tumbuhan hijau",
+  "scenes": [
+    {
+      "heading": "Apa itu Fotosintesis?",
+      "lead": "Mari kita pelajari tentang fotosintesis.",
+      "narration": "Fotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen. Proses ini sangat penting bagi kehidupan di Bumi.",
+      "bullets": [
+        "<b>Proses penting</b> bagi tumbuhan",
+        "<b>Menghasilkan makanan</b> dan oksigen",
+        "<b>Berlangsung di daun</b>"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Fotosintesis",
+        "meaning": "Proses mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen."
+      }
+    },
+    {
+      "heading": "Bagaimana Fotosintesis Bekerja?",
+      "lead": "Sekarang, kita lihat cara kerja fotosintesis.",
+      "narration": "Proses fotosintesis berlangsung di dalam daun, tepatnya di kloroplas. Di dalam kloroplas terdapat klorofil yang menangkap energi cahaya matahari.",
+      "bullets": [
+        "<b>Kloroplas</b> tempat fotosintesis",
+        "<b>Klorofil</b> menangkap cahaya",
+        "<b>Daun</b> sebagai lokasi utama"
+      ],
+      "diagram": [
+        "Cahaya",
+        "Klorofil",
+        "Glukosa"
+      ],
+      "formula": "",
+      "term": {
+        "name": "Klorofil",
+        "meaning": "Pigmen hijau yang menangkap energi cahaya matahari."
+      }
+    },
+    {
+      "heading": "Hasil Fotosintesis",
+      "lead": "Apa yang dihasilkan dari fotosintesis?",
+      "narration": "Hasil dari fotosintesis adalah glukosa, yang merupakan gula sederhana. Selain itu, oksigen dilepaskan ke udara melalui stomata di permukaan daun.",
+      "bullets": [
+        "<b>Glukosa</b> sebagai sumber energi",
+        "<b>Oksigen</b> dilepas ke udara",
+        "<b>Stomata</b> mengeluarkan oksigen"
+      ],
+      "diagram": [],
+      "formula": "6CO2 + 6H2O + cahaya → C6H12O6 + 6O2",
+      "term": {
+        "name": "Glukosa",
+        "meaning": "Gula sederhana yang dihasilkan dari fotosintesis."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa yang dihasilkan dari fotosintesis?",
+      "pilihan": [
+        "Glukosa dan oksigen",
+        "Hidrogen dan karbon",
+        "Air dan cahaya",
+        "Garam dan mineral"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Hasil fotosintesis adalah glukosa dan oksigen."
+    },
+    {
+      "pertanyaan": "Di mana fotosintesis berlangsung?",
+      "pilihan": [
+        "Di akar",
+        "Di batang",
+        "Di daun",
+        "Di bunga"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Fotosintesis berlangsung di daun, tepatnya di kloroplas."
+    },
+    {
+      "pertanyaan": "Apa fungsi klorofil?",
+      "pilihan": [
+        "Menangkap cahaya matahari",
+        "Menghasilkan air",
+        "Menyimpan glukosa",
+        "Mengeluarkan oksigen"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Klorofil berfungsi untuk menangkap energi cahaya matahari."
+    },
+    {
+      "pertanyaan": "Apa itu stomata?",
+      "pilihan": [
+        "Bagian dalam kloroplas",
+        "Pori-pori di daun",
+        "Pigmen hijau",
+        "Sumber energi"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Stomata adalah pori-pori kecil di permukaan daun yang mengeluarkan oksigen."
+    },
+    {
+      "pertanyaan": "Apa rumus fotosintesis?",
+      "pilihan": [
+        "C6H12O6 + O2",
+        "6CO2 + 6H2O + cahaya",
+        "O2 + H2O",
+        "C6H12O6 + 6O2"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Rumus fotosintesis adalah 6CO2 + 6H2O + cahaya."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1536,
+    "completion_tokens": 908,
+    "total_tokens": 2444,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": [],
+  "_validation_history": [
+    {
+      "attempt": 1,
+      "kind": "generation",
+      "problems": [],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 1536,
+        "completion_tokens": 908,
+        "total_tokens": 2444,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Hasil fotosintesis adalah glukosa dan oksigen.",
+          "Fotosintesis berlangsung di daun.",
+          "Fungsi klorofil adalah menangkap cahaya matahari.",
+          "Stomata adalah pori-pori di daun.",
+          "Rumus fotosintesis adalah 6CO2 + 6H2O + cahaya."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1345,
+          "completion_tokens": 197,
+          "total_tokens": 1542,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "_validation_attempts": 1
+}

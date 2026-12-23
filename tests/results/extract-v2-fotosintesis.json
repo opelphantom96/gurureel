@@ -1,0 +1,57 @@
+{
+  "judul": "Fotografi",
+  "mata_pelajaran": "IPA",
+  "ringkasan": "Halaman ini menjelaskan tentang proses fotosintesis yang dilakukan oleh tumbuhan hijau.",
+  "poin_penting": [
+    "Fotosintesis mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen.",
+    "Proses ini berlangsung di daun, di dalam kloroplas.",
+    "Di dalam kloroplas terdapat pigmen hijau bernama klorofil.",
+    "Klorofil inilah yang menangkap energi cahaya matahari.",
+    "Tanpa klorofil, tumbuhan tidak dapat berfotosintesis.",
+    "Hasil fotosintesis berupa glukosa, yaitu gula sederhana yang dipakai tumbuhan sebagai sumber energi dan bahan untuk tumbuh.",
+    "Oksigen yang dihasilkan dilepas ke udara melalui stomata, yaitu pori-pori kecil di permukaan daun."
+  ],
+  "istilah": [
+    {
+      "istilah": "Fotosintesis",
+      "arti": "Proses mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen."
+    },
+    {
+      "istilah": "Kloroplas",
+      "arti": "Bagian dalam daun tempat fotosintesis berlangsung."
+    },
+    {
+      "istilah": "Klorofil",
+      "arti": "Pigmen hijau yang menangkap energi cahaya matahari."
+    },
+    {
+      "istilah": "Glukosa",
+      "arti": "Gula sederhana yang dihasilkan dari fotosintesis."
+    },
+    {
+      "istilah": "Stomata",
+      "arti": "Pori-pori kecil di permukaan daun yang mengeluarkan oksigen."
+    }
+  ],
+  "rumus_atau_contoh": [
+    "6CO2 + 6H2O + cahaya → C6H12O6 + 6O2"
+  ],
+  "teks_terbaca": "Fotosintesis adalah proses tumbuhan hijau mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen. Proses ini berlangsung di dalam daun, tepatnya di bagian yang disebut kloroplas.\n\nDi dalam kloroplas terdapat pigmen hijau bernama klorofil. Klorofil inilah yang menangkap energi cahaya matahari dan memberi warna hijau pada daun. Tanpa klorofil, tumbuhan tidak dapat berfotosintesis.\n\nHasil fotosintesis berupa glukosa, yaitu gula sederhana yang dipakai tumbuhan sebagai sumber energi dan bahan untuk tumbuh. Oksigen yang dihasilkan dilepas ke udara melalui stomata, yaitu pori-pori kecil di permukaan daun.\n\nHal penting\n• Fotosintesis mengubah cahaya matahari, air, dan karbon dioksida menjadi makanan dan oksigen\n• Fotosintesis berlangsung di daun, di dalam kloroplas\n• Klorofil adalah pigmen hijau yang menangkap energi cahaya matahari\n• Klorofil memberi warna hijau pada daun\n\n6CO2 + 6H2O + cahaya → C6H12O6 + 6O2",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "prompt_tokens": 25880,
+    "completion_tokens": 684,
+    "total_tokens": 26564,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

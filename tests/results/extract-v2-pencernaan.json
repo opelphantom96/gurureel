@@ -1,0 +1,46 @@
+{
+  "judul": "Sistem Pencernaan Manusia",
+  "mata_pelajaran": "IPA",
+  "ringkasan": "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh.",
+  "poin_penting": [
+    "Sistem pencernaan mengubah makanan menjadi zat gizi yang dapat diserap tubuh.",
+    "Organ pencernaan: mulut, kerongkongan, lambung, usus halus, usus besar, dan anus.",
+    "Pencernaan dimulai di mulut.",
+    "Gigi mengunyah makanan menjadi potongan kecil.",
+    "Air liur mengandung enzim amilase yang memecah zat tepung menjadi gula.",
+    "Di lambung, makanan dicerna oleh asam lambung dan enzim pepsin yang memecah protein."
+  ],
+  "istilah": [
+    {
+      "istilah": "Enzim amilase",
+      "arti": "Enzim yang memecah zat tepung menjadi gula."
+    },
+    {
+      "istilah": "Asam lambung",
+      "arti": "Cairan yang membantu mencerna makanan di lambung."
+    },
+    {
+      "istilah": "Enzim pepsin",
+      "arti": "Enzim yang memecah protein di lambung."
+    }
+  ],
+  "rumus_atau_contoh": [],
+  "teks_terbaca": "Sistem pencernaan manusia adalah rangkaian organ yang bekerja sama untuk mengubah makanan menjadi zat gizi yang dapat diserap tubuh. Organ-organ itu antara lain mulut, kerongkongan, lambung, usus halus, usus besar, dan anus.\n\nPencernaan dimulai di mulut. Gigi mengunyah makanan menjadi potongan kecil, sedangkan air liur mengandung enzim amilase yang mulai memecah zat tepung menjadi gula. Dari mulut, makanan didorong ke lambung melalui kerongkongan.\n\nDi lambung, makanan dicerna oleh asam lambung dan enzim pepsin yang memecah protein. Setelah itu makanan masuk ke usus halus, tempat sebagian besar penyerapan zat gizi terjadi dengan bantuan enzim dari pankreas dan cairan empedu dari hati.\n\nHal penting\n• Sistem pencernaan mengubah makanan menjadi zat gizi yang dapat diserap tubuh\n• Organ pencernaan: mulut, kerongkongan, lambung, usus halus, usus besar, anus\n• Pencernaan dimulai di mulut\n• Air liur mengandung enzim amilase yang memecah zat tepung menjadi gula",
+  "model": "gpt-4o-mini-2024-07-18",
+  "usage": {
+    "prompt_tokens": 25880,
+    "completion_tokens": 581,
+    "total_tokens": 26461,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "attempts": 1
+}

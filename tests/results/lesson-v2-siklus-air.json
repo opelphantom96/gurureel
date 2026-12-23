@@ -1,0 +1,248 @@
+{
+  "title": "Siklus Air",
+  "subtitle": "Pelajaran IPA",
+  "scenes": [
+    {
+      "heading": "Pengertian Siklus Air",
+      "lead": "Mari kita pelajari apa itu siklus air.",
+      "narration": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus. Proses ini sangat penting untuk menjaga ketersediaan air bersih di bumi.",
+      "bullets": [
+        "<b>Siklus air</b> terjadi terus-menerus",
+        "<b>Penting untuk ketersediaan air</b>",
+        "<b>Perputaran air di bumi</b>"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Siklus Air",
+        "meaning": "Perputaran air di bumi yang terjadi terus-menerus."
+      }
+    },
+    {
+      "heading": "Proses Siklus Air",
+      "lead": "Sekarang, kita akan melihat bagaimana siklus air bekerja.",
+      "narration": "Air dari laut, sungai, dan danau menguap karena panas matahari. Uap air naik ke udara, mendingin, dan membentuk awan. Proses ini disebut evaporasi dan kondensasi.",
+      "bullets": [
+        "<b>Evaporasi</b>: Air menguap",
+        "<b>Kondensasi</b>: Uap membentuk awan",
+        "<b>Proses alami yang penting</b>"
+      ],
+      "diagram": [
+        "Air Laut",
+        "Evaporasi",
+        "Uap Air",
+        "Kondensasi",
+        "Awan"
+      ],
+      "formula": "",
+      "term": {
+        "name": "Evaporasi",
+        "meaning": "Air menguap karena panas matahari."
+      }
+    },
+    {
+      "heading": "Hujan dan Air Tanah",
+      "lead": "Mari kita lihat apa yang terjadi setelah awan terbentuk.",
+      "narration": "Ketika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan. Hujan yang jatuh di daratan sebagian meresap ke dalam tanah menjadi air tanah, dan sebagian lagi mengalir ke sungai dan kembali ke laut. Proses jatuhnya air hujan disebut presipitasi.",
+      "bullets": [
+        "<b>Presipitasi</b>: Air jatuh sebagai hujan",
+        "<b>Air tanah</b> dari hujan",
+        "<b>Air mengalir kembali ke laut</b>"
+      ],
+      "diagram": [],
+      "formula": "",
+      "term": {
+        "name": "Presipitasi",
+        "meaning": "Air jatuh sebagai hujan."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "pertanyaan": "Apa yang dimaksud dengan siklus air?",
+      "pilihan": [
+        "Perputaran air di bumi",
+        "Air yang mengalir ke sungai",
+        "Air yang menguap",
+        "Air yang jatuh sebagai hujan"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Siklus air adalah perputaran air di bumi yang terjadi terus-menerus."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi saat air menguap?",
+      "pilihan": [
+        "Air menjadi awan",
+        "Air menjadi air tanah",
+        "Air menguap karena panas matahari",
+        "Air jatuh sebagai hujan"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Air dari laut, sungai, dan danau menguap karena panas matahari."
+    },
+    {
+      "pertanyaan": "Apa proses ketika uap air membentuk awan?",
+      "pilihan": [
+        "Evaporasi",
+        "Presipitasi",
+        "Kondensasi",
+        "Transpirasi"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Uap air mendingin dan membentuk awan dalam proses kondensasi."
+    },
+    {
+      "pertanyaan": "Apa yang terjadi setelah awan jenuh?",
+      "pilihan": [
+        "Air menguap",
+        "Air jatuh sebagai hujan",
+        "Air mengalir ke laut",
+        "Air menjadi awan"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Ketika awan sudah jenuh, air jatuh kembali ke bumi sebagai hujan."
+    },
+    {
+      "pertanyaan": "Apa yang dimaksud dengan presipitasi?",
+      "pilihan": [
+        "Air menguap",
+        "Air jatuh sebagai hujan",
+        "Air yang diserap akar",
+        "Air yang mengalir ke sungai"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Proses jatuhnya air hujan disebut presipitasi."
+    }
+  ],
+  "_model": "gpt-4o-mini-2024-07-18",
+  "_usage": {
+    "prompt_tokens": 1460,
+    "completion_tokens": 929,
+    "total_tokens": 2389,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "_attempts": 1,
+  "_validation_problems": [],
+  "_validation_history": [
+    {
+      "attempt": 1,
+      "kind": "generation",
+      "problems": [],
+      "model": "gpt-4o-mini-2024-07-18",
+      "usage": {
+        "prompt_tokens": 1460,
+        "completion_tokens": 929,
+        "total_tokens": 2389,
+        "prompt_tokens_details": {
+          "cached_tokens": 1152,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "adjudicator": {
+        "verdicts": [
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            false,
+            true,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ],
+        "reasons": [
+          "Siklus air adalah perputaran air di bumi.",
+          "Air menguap karena panas matahari adalah proses evaporasi.",
+          "Proses ketika uap air membentuk awan adalah kondensasi.",
+          "Setelah awan jenuh, air jatuh sebagai hujan.",
+          "Presipitasi adalah air jatuh sebagai hujan."
+        ],
+        "model": "gpt-4o-mini-2024-07-18",
+        "usage": {
+          "prompt_tokens": 1268,
+          "completion_tokens": 196,
+          "total_tokens": 1464,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "arithmetic_truths": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "_validation_attempts": 1
+}
